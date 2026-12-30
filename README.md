@@ -58,7 +58,7 @@ For testing, I used `pytest` to check important functions independently. This he
 
 4. Run the application:
 
-   `python project.py`
+   `python main.py`
 
 5. Follow the instructions displayed in the terminal to manage your transactions.
 
@@ -66,6 +66,6 @@ For testing, I used `pytest` to check important functions independently. This he
 
 To run the unit tests, execute the following command in your terminal:
 
-`pytest test_project.py`
+`pytest test_main.py`
 
 The tests check whether the selected functions work as expected.
