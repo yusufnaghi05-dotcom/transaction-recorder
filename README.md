@@ -1,9 +1,5 @@
 # Transaction Recorder
 
-## URL Video Demo
-
-(To be added after uploading the demonstration video.)
-
 ## Description
 
 Transaction Recorder is a command-line application developed using Python to help users record and manage their personal financial transactions. The program allows users to keep track of their income and expenses, view their transaction history, and calculate their ending balance.
